@@ -10,7 +10,7 @@
   <p>Ianthina upgrades crypto wallets so future quantum computers can't steal the money in them.</p>
 
   <p>
-    <a href="https://github.com/ianthina-labs/ianthina">Monorepo</a> ·
+    
     <a href="https://github.com/ianthina-labs/docs">Docs</a> ·
     <a href="https://github.com/ianthina-labs/brand">Brand</a> ·
     <a href="../SECURITY.md">Security</a>
