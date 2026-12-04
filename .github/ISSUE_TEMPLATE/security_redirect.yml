@@ -1,0 +1,25 @@
+name: Security vulnerability (private report)
+description: Security issues must be reported privately. This form explains how.
+title: "Security contact request"
+labels: ["security"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Please do not disclose vulnerabilities in public issues
+
+        Report security issues privately through **GitHub private vulnerability reporting**:
+
+        1. Open the **Security** tab of the affected repository.
+        2. Select **Report a vulnerability**.
+
+        See our [security policy](https://github.com/ianthina-labs/.github/security/policy) for scope and what to expect.
+
+        If private reporting isn't available, open an issue titled **"Security contact request"** with **no details** about the vulnerability, and a maintainer will arrange a private channel.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I understand this issue is public and I will not include any vulnerability details.
+          required: true
